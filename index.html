@@ -59,6 +59,18 @@ header{position:absolute;z-index:9;inset:0 0 auto;display:flex;align-items:cente
 .end{background:#35090f;padding:0 max(5vw,20px) 40px;text-align:center}.end h2{margin-bottom:34px}.end .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .end small{display:block;margin-top:clamp(70px,9vw,120px);font-size:14px;color:#e0bfae}
 @media(max-width:760px){.hd h1,.hd .h1b{font-weight:700;line-height:1.15;font-size:clamp(46px,14.5vw,72px)}.stage{width:112vw;bottom:20svh}.fires{flex-direction:column;height:150svh;max-height:1100px}.fire b{font-size:38px}.num{grid-template-columns:1fr;gap:50px}.wheel{height:118vw;--r:96vw}.plate{top:calc(var(--r)*1.3)}.plate{width:90vw;margin-left:-45vw}.table{padding-top:90px}}
+
+.steps{max-width:1300px;margin:auto;padding:clamp(100px,14vw,200px) max(5vw,20px)}
+.steps ol{list-style:none;margin-top:clamp(30px,5vw,70px)}.steps li{display:grid;grid-template-columns:1.1fr 1fr;gap:6px 6vw;align-items:center;padding:clamp(26px,4vw,54px) 0;opacity:.2;transition:opacity .6s}.steps li.on{opacity:1}
+.steps b{font-size:clamp(44px,7.6vw,118px);line-height:1.1;transition:color .6s}.steps li.on b{color:var(--ember)}.steps p{max-width:36ch;font-size:clamp(18px,1.7vw,24px)}
+.rice{position:relative;height:100svh;min-height:560px;overflow:hidden}.rice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.rice::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--bg),transparent 22%,transparent 50%,#0b0605f2)}.rice div{position:absolute;z-index:2;inset:auto 0 0;padding:0 max(5vw,20px) clamp(50px,7vw,90px)}.rice p{max-width:40ch;margin-top:14px;color:#ecd9c3}
+.spc{padding:clamp(100px,13vw,190px) max(5vw,20px);display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;max-width:1500px;margin:auto}
+.sp{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,20px)}.sp button{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 30%,#8a5a36,#4a2614 72%);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .4s}.sp img{width:66%;height:66%;object-fit:contain}.sp .on{transform:scale(1.06);box-shadow:0 0 0 3px var(--ember),0 14px 50px #ff7a2b55}
+.spt{min-height:9.5em}.spt b{display:block;font-size:clamp(50px,7vw,110px);line-height:1.15;color:var(--ember);margin-top:26px}.spt p{max-width:32ch;font-size:clamp(18px,1.6vw,23px)}
+.home{padding:clamp(90px,12vw,180px) max(5vw,20px) 0;background:var(--bg)}.home p{font-size:clamp(30px,4.6vw,74px);line-height:1.4;font-weight:600;max-width:19em;margin:auto}
+.feast{background:#35090f;padding-bottom:clamp(90px,11vw,160px)}.feast figure{position:relative;height:min(90svh,860px);overflow:hidden}.feast img{width:100%;height:100%;object-fit:cover}.feast figure::after{content:"";position:absolute;inset:0;background:linear-gradient(#35090f,transparent 25%,transparent 60%,#35090f)}
+.feast div{padding:0 max(5vw,20px);display:grid;grid-template-columns:1.2fr 1fr;gap:20px 6vw;align-items:end}.feast p{max-width:40ch;color:#ecd2bf}
+@media(max-width:760px){.steps li,.spc,.feast div{grid-template-columns:1fr}.spc{gap:20px}.spt{order:-1}.spt b{margin-top:14px}}
 </style></head><body>
 <header><a class="wm" href="#top" data-t="wm"></a><button class="lang"></button></header>
 <section class="hero" id="top"><div class="glow"></div>
@@ -74,8 +86,13 @@ header{position:absolute;z-index:9;inset:0 0 auto;display:flex;align-items:cente
  <button class="fire"><img src="brands/al-romansiah/site/grill.webp" alt="" loading="lazy"><div><b data-t="m2"></b><span data-t="m2d"></span></div></button>
  <button class="fire cut"><img src="brands/al-romansiah/site/madfoon.webp" alt="" loading="lazy"><div><b data-t="m3"></b><span data-t="m3d"></span></div></button>
 </section>
+<section class="steps"><h2 class="rv" data-t="st"></h2><ol><li><b data-t="s1"></b><p data-t="s1d"></p></li><li><b data-t="s2"></b><p data-t="s2d"></p></li><li><b data-t="s3"></b><p data-t="s3d"></p></li><li><b data-t="s4"></b><p data-t="s4d"></p></li></ol></section>
+<section class="rice"><img src="brands/al-romansiah/site/rice.webp" alt="" loading="lazy"><div><h2 class="rv" data-t="r"></h2><p data-t="rd"></p></div></section>
 <section class="table"><div class="names"></div><p class="info" aria-live="polite"></p><div class="wheel"></div></section>
+<section class="spc"><div class="sp"></div><div><h2 data-t="sp"></h2><div class="spt" aria-live="polite"><b></b><p></p></div></div></section>
+<section class="home"><p class="rv" data-t="home"></p></section>
 <section class="num"><div class="rv"><b>1997</b><p data-t="n1"></p></div><div class="rv"><b dir="ltr">+60</b><p data-t="n2"></p></div></section>
+<section class="feast"><figure><img src="brands/al-romansiah/site/banquet.webp" alt="" loading="lazy"></figure><div><h2 class="rv" data-t="f"></h2><p data-t="fd"></p></div></section>
 </main>
 <footer class="end"><h2 class="rv" data-t="end"></h2><div class="row"><a class="btn" href="tel:920000144"><span data-t="call"></span>&nbsp;<bdi>920000144</bdi></a><a class="btn o" href="https://alromansiah.com/ar/branches" target="_blank" rel="noopener" data-t="br"></a></div><small data-t="note"></small></footer>
 <script>const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -89,7 +106,7 @@ const tt=a=>a[lang==='ar'?0:1];
 function boot(){$$('.lang').forEach(e=>e.onclick=()=>{setLang(lang==='ar'?'en':'ar');history.replaceState(0,'',lang==='en'?'?lang=en':location.pathname)});setLang(lang);
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});$$('.rv').forEach(e=>io.observe(e))}
 
-const T={wm:['الرومانسية','Al Romansiah'],h1a:['وش تحت الغطا؟','What’s under the lid?'],h1b:['أكل يحبه قلبك','Food your heart loves'],lift:['ارفع الغطا','Lift the lid'],back:['رجّع الغطا','Close it again'],see:['شوف كيف نطبخه','See how it’s cooked'],
+const T={st:["المندي على مهله.", "Mandi takes its time."],s1:["الجمر", "Embers"],s1d:["يولع الحطب في التنّور لين يصير جمر هادي، بلا لهب.", "Wood burns down in the pit until only quiet embers are left."],s2:["القدر", "The pot"],s2d:["ينزل الرز والمرق أول، ويصير تحت اللحم مباشرة.", "Rice and broth go in first, right beneath the meat."],s3:["التعليقة", "The hang"],s3d:["يتعلّق اللحم فوق الرز، وكل قطرة منه تنزل في القدر.", "The meat hangs above, and every drop falls into the rice."],s4:["الغطا", "The lid"],s4d:["يتغطّى التنّور ويتسكّر، وما ينفتح إلا وقت السفرة.", "The pit is sealed, and opened only when it’s time to eat."],r:["الرز يشرب من اللحم.", "The rice drinks from the meat."],rd:["عشان كذا المندي ما يحتاج صلصة. النكهة كلها في الحبة.", "That’s why mandi needs no sauce. All the flavour is in the grain."],sp:["شمّه قبل لا تذوقه.", "Smell it before you taste it."],home:["بدأت الفكرة بنقل الأكل الشعبي من بين جدران البيوت، بنفس الوصفة الأصلية، إلى سفرة تجمع الكل.", "It began by bringing traditional food out of the home, with the same original recipe, to a table that fits everyone."],f:["عزيمتك كبيرة؟ عندك مضياف.", "Big occasion? Call on Medyaf."],fd:["مضياف هي خدمة الرومانسية للتموين والحفلات.", "Medyaf is Al Romansiah’s service for catering and events."],wm:['الرومانسية','Al Romansiah'],h1a:['وش تحت الغطا؟','What’s under the lid?'],h1b:['أكل يحبه قلبك','Food your heart loves'],lift:['ارفع الغطا','Lift the lid'],back:['رجّع الغطا','Close it again'],see:['شوف كيف نطبخه','See how it’s cooked'],
 t1:['ثلاث نيران، وكل وحدة لها طعمها.','Three fires, each with its own taste.'],
 m1:['المندي','Mandi'],m1d:['يتعلّق اللحم فوق الجمر في تنّور تحت الأرض، ويستوي على مهله.','Meat hangs over embers in an underground oven and cooks slowly.'],
 m2:['المظبي','Madhbi'],m2d:['يُشوى على حجر حامي فوق الجمر، فيطلع محمّر ومدخّن.','Grilled on hot stones over charcoal until browned and smoky.'],
@@ -121,5 +138,11 @@ const wh=$('.wheel');let cur=0,rot=0;D.forEach((d,i)=>{const m=new Image;m.src=`
 function go(n){rot+=n;cur=((rot%4)+4)%4;$$('.plate').forEach((p,i)=>{let k=i-rot;const a=(((k+2)%4+4)%4-2);const R=`calc(var(--r)*-1.02)`;p._a=p._a===undefined?a*62:p._a+(n?-n*62:0);if(p._a<-125){p._a+=248;p.style.transition='none'}else if(p._a>125){p._a-=248;p.style.transition='none'}else p.style.transition='';const t=`rotate(${p._a}deg) translateY(${R}) rotate(${-p._a}deg) scale(${a?.62:1})`;p.style.transform=t;p.style.filter=a?'brightness(.4)':'none';p.style.zIndex=a?1:2;p.setAttribute('aria-hidden',!!a)});label()}
 function label(){$$('.names button').forEach((b,i)=>{b.textContent=tt(D[i][1]);b.classList.toggle('on',i===cur);b.setAttribute('aria-pressed',i===cur)});$('.info').textContent=tt(D[cur][2])}
 let wx=null;wh.onpointerdown=e=>{wx=e.clientX};addEventListener('pointerup',e=>{if(wx===null)return;const d=e.clientX-wx;wx=null;if(Math.abs(d)>40)go(d>0?-1:1)});
-onLang.push(label,()=>$('.h1b').textContent=tt(T.h1b));boot();go(0);
+onLang.push(label,()=>$('.h1b').textContent=tt(T.h1b));/* البهارات */
+const SP=[['cardamom',['هيل','Cardamom'],['ريحة القهوة السعودية، وأول شي تشمّه من رز المندي.','The scent of Saudi coffee, and the first thing you smell in the rice.']],['cinnamon',['قرفة','Cinnamon'],['دفا خفيف يمشي مع اللحم.','A soft warmth that suits lamb.']],['clove',['مسمار','Clove'],['حبّتين تكفي القدر كله.','Two are enough for the whole pot.']],['saffron',['زعفران','Saffron'],['خيوط قليلة، واللون ذهب.','A few threads and the rice turns gold.']],['loomi',['لومي أسود','Black lime'],['حموضة مدخّنة ما تلقاها إلا في الخليج.','A smoky sourness you find around the Gulf.']],['pepper',['فلفل أسود','Black pepper'],['اللذعة اللي ترتّب باقي النكهات.','The bite that puts the rest in order.']],['cumin',['كمون','Cumin'],['ترابي ودافي، وصاحب المظبي.','Earthy and warm, a friend of madhbi.']],['bay',['ورق غار','Bay leaf'],['ينحط مع المرق ويطلع قبل التقديم.','Goes in with the broth, comes out before serving.']],['turmeric',['كركم','Turmeric'],['لون الشمس على الرز.','Sunlight on the rice.']]];let sc=3;
+$('.sp').innerHTML=SP.map(s=>`<button><img src="brands/al-romansiah/site/${s[0]}.webp" alt="" loading="lazy"></button>`).join('');
+function spice(){const b=$('.spt b'),s=SP[sc];b.textContent=tt(s[1]);$('.spt p').textContent=tt(s[2]);if(!CALM)b.animate([{opacity:0,filter:'blur(14px)',transform:'translateY(18px)'},{opacity:1,filter:'none',transform:'none'}],{duration:600,easing:'cubic-bezier(.2,.8,.2,1)'});$$('.sp button').forEach((e,i)=>{e.classList.toggle('on',i===sc);e.setAttribute('aria-label',tt(SP[i][1]));e.setAttribute('aria-pressed',i===sc)})}
+$$('.sp button').forEach((e,i)=>e.onclick=()=>{sc=i;spice()});onLang.push(spice);
+{const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{rootMargin:'-32% 0px -32% 0px'});$$('.steps li').forEach(e=>io.observe(e))}
+boot();go(0);
 </script></body></html>
